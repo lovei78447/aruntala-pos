@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#EDE3D5"/>
+      <stop offset="100%" stop-color="#D2C2AE"/>
+    </radialGradient>
+    <radialGradient id="coffee" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#9B6A42"/>
+      <stop offset="78%" stop-color="#6F4427"/>
+      <stop offset="100%" stop-color="#4A2B18"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2C1B18" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="368" rx="190" ry="38" fill="#B5A089" opacity="0.45"/>
+  <g filter="url(#sh)">
+    <ellipse cx="320" cy="248" rx="164" ry="164" fill="#F8F5F0"/>
+    <ellipse cx="320" cy="248" rx="134" ry="134" fill="#EAE2D7"/>
+    <path d="M430 220 C486 220 486 276 430 276" fill="none" stroke="#F6F2EC" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="320" cy="248" r="118" fill="#FAF7F3"/>
+    <circle cx="320" cy="248" r="102" fill="url(#coffee)"/>
+    <!-- Rosetta latte art -->
+    <g fill="#F6EEE3" opacity="0.95">
+      <path d="M320 176 C296 196 296 222 320 226 C344 222 344 196 320 176 Z"/>
+      <path d="M320 232 C282 212 248 228 258 248 C272 252 296 244 320 238 C344 244 368 252 382 248 C392 228 358 212 320 232 Z"/>
+      <path d="M320 256 C276 238 246 260 264 278 C280 280 302 268 320 262 C338 268 360 280 376 278 C394 260 364 238 320 256 Z"/>
+      <path d="M320 282 C288 268 266 286 282 300 C296 300 308 292 320 287 C332 292 344 300 358 300 C374 286 352 268 320 282 Z"/>
+      <path d="M320 318 C312 302 316 292 320 288 C324 292 328 302 320 318 Z"/>
+    </g>
+    <circle cx="320" cy="248" r="102" fill="none" stroke="#EDE0CF" stroke-width="2" opacity="0.5"/>
+  </g>
+  <ellipse cx="122" cy="118" rx="16" ry="11" transform="rotate(-35 122 118)" fill="#4A2B18"/>
+  <path d="M110 112 Q122 120 134 124" stroke="#8C5D3C" stroke-width="2" fill="none"/>
+  <ellipse cx="520" cy="390" rx="14" ry="10" transform="rotate(28 520 390)" fill="#4A2B18"/>
+  <path d="M510 385 Q520 392 530 395" stroke="#8C5D3C" stroke-width="2" fill="none"/>
+</svg>

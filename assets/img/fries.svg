@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECEEF0"/>
+      <stop offset="100%" stop-color="#D4D8DD"/>
+    </linearGradient>
+    <linearGradient id="fry" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F2C35D"/>
+      <stop offset="100%" stop-color="#C98D28"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1E2328" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Sauce ramekin -->
+    <ellipse cx="486" cy="316" rx="54" ry="26" fill="#2F3438"/>
+    <ellipse cx="486" cy="306" rx="46" ry="20" fill="#FAF6EE"/>
+    <ellipse cx="486" cy="304" rx="38" ry="14" fill="#EFE4C9"/>
+    <!-- Bowl back -->
+    <ellipse cx="290" cy="284" rx="164" ry="52" fill="#32373C"/>
+    <!-- Golden truffle fries -->
+    <g stroke="#B87A1A" stroke-width="1.5">
+      <rect x="190" y="132" width="22" height="162" rx="6" transform="rotate(-18 201 213)" fill="url(#fry)"/>
+      <rect x="220" y="108" width="22" height="186" rx="6" transform="rotate(-10 231 201)" fill="url(#fry)"/>
+      <rect x="252" y="96" width="24" height="196" rx="6" transform="rotate(-3 264 194)" fill="url(#fry)"/>
+      <rect x="284" y="114" width="22" height="180" rx="6" transform="rotate(4 295 204)" fill="url(#fry)"/>
+      <rect x="314" y="104" width="24" height="190" rx="6" transform="rotate(11 326 199)" fill="url(#fry)"/>
+      <rect x="346" y="124" width="22" height="170" rx="6" transform="rotate(19 357 209)" fill="url(#fry)"/>
+      <rect x="206" y="168" width="22" height="128" rx="6" transform="rotate(-24 217 232)" fill="#EBB44A"/>
+      <rect x="268" y="146" width="22" height="148" rx="6" transform="rotate(-7 279 220)" fill="#F5CB6B"/>
+      <rect x="304" y="152" width="22" height="142" rx="6" transform="rotate(8 315 223)" fill="#F2C35D"/>
+      <rect x="336" y="162" width="22" height="132" rx="6" transform="rotate(24 347 228)" fill="#E5A83A"/>
+    </g>
+    <!-- Bowl front -->
+    <path d="M126 284 C132 372 198 408 290 408 C382 408 448 372 454 284 C406 318 174 318 126 284 Z" fill="#23272B"/>
+    <path d="M126 284 C174 318 406 318 454 284" fill="none" stroke="#4D545C" stroke-width="4"/>
+    <!-- Parmesan & parsley specks -->
+    <g fill="#FFF9EC" opacity="0.9">
+      <circle cx="244" cy="188" r="3.5"/><circle cx="272" cy="176" r="3"/><circle cx="308" cy="196" r="4"/>
+      <circle cx="336" cy="218" r="3"/><circle cx="262" cy="230" r="3.5"/><circle cx="294" cy="242" r="3"/>
+      <circle cx="322" cy="252" r="3.5"/><circle cx="222" cy="246" r="3"/>
+    </g>
+    <g fill="#4E7E43">
+      <circle cx="256" cy="204" r="3.2"/><circle cx="288" cy="212" r="2.8"/><circle cx="318" cy="226" r="3.2"/>
+      <circle cx="278" cy="254" r="2.8"/><circle cx="348" cy="242" r="3"/>
+    </g>
+  </g>
+</svg>
